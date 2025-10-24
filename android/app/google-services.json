@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "205361620711",
+    "project_id": "meal-app-get",
+    "storage_bucket": "meal-app-get.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:205361620711:android:6efe3fba15ba7f1bb4a442",
+        "android_client_info": {
+          "package_name": "com.example.meal_app_get"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "205361620711-1vgql23dqmkg6877hqv4enu5h40e908m.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.meal_app_get",
+            "certificate_hash": "f43e62c1792ddca2916f03215ebc52e7aa0a0b56"
+          }
+        },
+        {
+          "client_id": "205361620711-74j0p5v7u0rcbfb0efkhvu2hp7g3p7k0.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBGWqSC1uu7-iXb0MGCKp1QRCyMPJxRDio"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "205361620711-74j0p5v7u0rcbfb0efkhvu2hp7g3p7k0.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
